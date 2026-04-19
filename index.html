@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="screen-orientation" content="landscape">
+    <title>合金弹头 - Metal Slug</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="touch-controls">
+            <div class="dpad">
+                <button class="dpad-btn up" data-key="w">▲</button>
+                <button class="dpad-btn left" data-key="a">◀</button>
+                <button class="dpad-btn right" data-key="d">▶</button>
+                <button class="dpad-btn down" data-key="s">▼</button>
+            </div>
+            <div class="action-btns">
+                <button class="action-btn shoot" data-key="j">射击</button>
+                <button class="action-btn grenade" data-key="k">手雷</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
